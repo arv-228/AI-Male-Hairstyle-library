@@ -9,17 +9,6 @@
 - `index.html` — the whole site: search (Chinese + English), 18 category filters, sort, random pick, session favorites, detail modal with copy-prompt / download, lazy loading with a load-more button.
 - `assets/front/` — 784 AI-redrawn front portraits (780×780 JPEG, pure white background). Every face is a fictional face generated from a text prompt; no real person's photograph was used as input. See the disclaimer on the site.
 
-## Run locally
-
-```bash
-python3 -m http.server 8000
-# open http://localhost:8000/
-```
-
-## Deploy
-
-GitHub Pages, from the `main` branch, folder `/ (root)`. A `.nojekyll` file is included so Pages serves the site as-is.
-
 ## License
 
 - Site code: MIT License.
